@@ -3,3 +3,15 @@
 body{
     background: white;
 }
+
+.Text {
+    margin: 0;
+    padding: 300px;
+    text-align: center;
+    font-size: 30px;
+    font-family: Archivo Black;
+}
+
+p {
+    color: darkred;
+}
